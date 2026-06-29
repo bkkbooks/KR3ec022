@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3ec022/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 證治本草
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ec022.xml
+hash: sha256:5948fa93ed120425cf56b049f93a99a83787d1b38d6ca8e0bde04f20b598479d
